@@ -56,4 +56,4 @@ the two directly.
 - `./watch.sh` runs continuously and auto-compiles. Never run `./build.sh`
   merely to check that the document compiles.
 - The repository is tagged `semester-thesis` at the submitted state and `v2` at
-  the revision. The appendix links to `semester-thesis`. Neither tag moves.
+  the revision. The appendix links to `semester-thesis`, and to the `cavity-thesis` tag of `Felixiose/maxwellgp`. Neither tag moves.

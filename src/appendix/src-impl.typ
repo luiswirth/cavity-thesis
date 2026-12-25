@@ -6,7 +6,7 @@ All software for this thesis is open-source on GitHub.
 Each repository carries a README documenting its purpose, setup, and usage, so the code remains the single source of truth and this thesis does not restate implementation details.
 The numerical results reported here are reproducible from these repositories through the scripts described in their READMEs.
 
-To pin the thesis to a fixed state, the links below point to the `semester-thesis` git tag of each repository.
+To pin the thesis to a fixed state, the links below point to the `semester-thesis` git tag of each `cavity-*` repository and to the `cavity-thesis` tag of `maxwellgp`.
 Later development continues on the main branch without affecting these references.
 
 == `maxwellgp`
@@ -16,7 +16,7 @@ The general Maxwell-constrained EPGP library: plane-wave feature maps, the GP re
 #[
   #set text(size: 20pt)
   #set align(center)
-  #link("https://github.com/luiswirth/maxwellgp/tree/semester-thesis")[`github:luiswirth/maxwellgp`]
+  #link("https://github.com/Felixiose/maxwellgp/tree/cavity-thesis")[`github:Felixiose/maxwellgp`]
 ]
 
 == `cavity-maxwellgp`
